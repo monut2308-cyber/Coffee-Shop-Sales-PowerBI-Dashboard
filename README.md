@@ -8,8 +8,7 @@ Analyzed 149K+ transactions ($699K total revenue) across 3 coffee shop locations
 * **DAX Functions:** `SUMX`, `DISTINCTCOUNT`, `CALCULATE`, `REMOVEFILTERS`, `RANKX`, `ALL`
 
 ## 📊 Dashboard Preview
-![Coffee Shop Dashboard](Screenshot%202026-12-18%20194046.png)
-
+![Coffee Shop Dashboard](Dashboard.jpeg)
 ## 🔍 Key Insights
 * **Steady Growth:** Monthly revenue grew consistently from January to June, peaking in June.
 * **Balanced Stores:** All 3 locations contribute almost equally—Hell's Kitchen (34%), Astoria (33%), and Lower Manhattan (33%).
