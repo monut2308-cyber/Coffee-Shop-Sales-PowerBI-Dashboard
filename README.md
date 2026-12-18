@@ -8,7 +8,7 @@ Analyzed 149K+ transactions ($699K total revenue) across 3 coffee shop locations
 * **DAX Functions:** `SUMX`, `DISTINCTCOUNT`, `CALCULATE`, `REMOVEFILTERS`, `RANKX`, `ALL`
 
 ## 📊 Dashboard Preview
-![Coffee Shop Dashboard](Screenshot 2026-12-18 194046.png)
+![Coffee Shop Dashboard](Screenshot%202026-12-18%20194046.png)
 
 ## 🔍 Key Insights
 * **Steady Growth:** Monthly revenue grew consistently from January to June, peaking in June.
